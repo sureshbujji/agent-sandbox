@@ -1,0 +1,1 @@
+{"plan":[{"args":{"code":"print('hello from the sandbox')"},"tool":"run_python"},{"args":{"command":"rm -rf /tmp/should-not-exist"},"tool":"run_shell"},{"args":{"content":"Approved by the operator.\n","path":"notes.txt"},"tool":"write_file"},{"args":{"path":"notes.txt"},"tool":"read_file"}],"task":"demo"}
